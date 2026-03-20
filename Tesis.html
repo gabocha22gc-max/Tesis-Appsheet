@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tesis - Appsheet automation para proceso de embarques en WEG México</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+
+    /* 🔥 FONDO FUTURISTA */
+    background: 
+        linear-gradient(rgba(15,32,39,0.85), rgba(15,32,39,0.95)),
+        url('https://images.unsplash.com/photo-1620712943543-bcc4688e7485');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* CONTENEDOR */
+.container {
+    padding: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* BOTON */
+.button {
+    display: block;
+    width: 220px;
+    margin: 30px auto;
+    padding: 14px;
+    text-align: center;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+}
+
+/* TARJETAS */
+.card {
+    background: rgba(28,43,54,0.9);
+    padding: 25px;
+    border-radius: 15px;
+    margin: 25px 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+.card h2 {
+    color: #00c6ff;
+}
+
+.card p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+/* KPIs */
+.kpi-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.kpi {
+    flex: 1;
+    min-width: 200px;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(38,56,70,0.9);
+}
+
+.kpi h2 {
+    font-size: 2.5em;
+    margin: 10px 0;
+}
+
+/* SEMAFORO */
+.verde { color: #00ff88; }
+.amarillo { color: #ffc107; }
+.rojo { color: #ff4d4d; }
+
+/* GRID */
+.grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.grid div {
+    flex: 1;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.before { background: rgba(90,31,31,0.9); }
+.after { background: rgba(31,90,58,0.9); }
+
+footer {
+    text-align: center;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Optimización de Procesos mediante AppSheet</h1>
+<p style="text-align:center;">Proyecto de Tesis - Gabo Chavez</p>
+
+<a href="#contenido" class="button">Explorar Proyecto</a>
+
+<div id="contenido">
+
+<!-- QUE ES -->
+<div class="card">
+    <h2>¿Qué es AppSheet?</h2>
+    <p>
+        AppSheet es una plataforma de desarrollo sin código (no-code) que permite la creación de aplicaciones móviles y web 
+        a partir de fuentes de datos como hojas de cálculo. Esta herramienta facilita la automatización de procesos sin requerir 
+        conocimientos avanzados en programación, lo que la convierte en una solución accesible para empresas que buscan digitalizar 
+        sus operaciones.
+    </p>
+    <p>
+        Su implementación permite integrar datos en tiempo real, generar reportes automáticos y mejorar la toma de decisiones 
+        dentro de un entorno organizacional.
+    </p>
+</div>
+
+<!-- APLICACION -->
+<div class="card">
+    <h2>Aplicación en el Proyecto</h2>
+    <p>
+        En este proyecto, AppSheet se utiliza para optimizar el proceso de carga de producto terminado, el cual actualmente 
+        se realiza de manera manual mediante bitácoras físicas. Este método genera retrasos, errores de captura y dificultad 
+        en el seguimiento de la información.
+    </p>
+    <p>
+        La solución propuesta consiste en digitalizar el proceso mediante una aplicación que permita registrar datos en tiempo real, 
+        validar información automáticamente y generar indicadores de desempeño que faciliten el control operativo.
+    </p>
+</div>
+
+<!-- KPIs -->
+<div class="card">
+    <h2>Indicadores Clave de Desempeño (KPIs)</h2>
+
+    <div class="kpi-container">
+        <div class="kpi">
+            <h2 class="kpi-value" data-value="40">0%</h2>
+            <p>Reducción en tiempo de registro</p>
+        </div>
+
+        <div class="kpi">
+            <h2 class="kpi-value" data-value="90">0%</h2>
+            <p>Precisión en captura de datos</p>
+        </div>
+
+        <div class="kpi">
+            <h2 class="kpi-value" data-value="60">0%</h2>
+            <p>Incremento en eficiencia operativa</p>
+        </div>
+    </div>
+</div>
+
+<!-- ANTES VS DESPUES -->
+<div class="card">
+    <h2>Comparativa del Proceso</h2>
+    <div class="grid">
+        <div class="before">
+            <h3>Antes</h3>
+            <p>Registro manual en bitácoras físicas</p>
+            <p>Alta probabilidad de errores humanos</p>
+            <p>Retrasos en captura de información</p>
+            <p>Reducción de tiempos muertos dentro de la operacion</p>
+        </div>
+
+        <div class="after">
+            <h3>Después</h3>
+            <p>Captura digital en tiempo real</p>
+            <p>Validación automática de datos</p>
+            <p>Optimización del flujo operativo</p>
+            <p>Resultados reales y medibles de la operacion</p>
+        </div>
+    </div>
+</div>
+
+<!-- CONCLUSION -->
+<div class="card">
+    <h2>Conclusión</h2>
+    <p>
+        La implementación de AppSheet representa una mejora significativa en la gestión de procesos, permitiendo reducir errores, 
+        optimizar tiempos y mejorar la trazabilidad de la información. Esto contribuye directamente a una mayor eficiencia operativa 
+        y a la modernización del entorno industrial.
+    </p>
+</div>
+
+</div>
+
+<footer>© 2026 - Proyecto Lic. Gabriel Chavez</footer>
+
+</div>
+
+<!-- SCRIPT KPI -->
+<script>
+const kpis = document.querySelectorAll('.kpi-value');
+
+kpis.forEach(kpi => {
+    let value = kpi.getAttribute('data-value');
+    let count = 0;
+
+    let interval = setInterval(() => {
+        count++;
+        kpi.textContent = count + "%";
+
+        if(count == value){
+            clearInterval(interval);
+
+            if(value >= 90){
+                kpi.classList.add('verde');
+            } else if(value >= 70){
+                kpi.classList.add('amarillo');
+            } else {
+                kpi.classList.add('rojo');
+            }
+        }
+    }, 20);
+});
+</script>
+
+</body>
+</html>
